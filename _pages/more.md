@@ -102,12 +102,13 @@ Here's a [visual journey](https://sohomghosh.github.io/gallery/){:target="_blank
 <details>
   <summary>2026</summary>
  <ul>
+  <li> Dec 2026: Played Harmonica, Cajon, and other percussion instruments at Apple's Year End Party 2026. </li>
   <li> Nov 2026: Visited Ujjain (Mahakaleshwar Temple), Omkareshwar, Maheshwar, Indore, Jabalpur. Celebrated Diwali. Watched Ramayana (Part-1). </li>
   <li> Oct 2026: Visited Srisailam, Pareshnath, Sasaram. Explored Hyderabad & Kolkata. Celebrated Durga Pujo. Watched 3 Bengali movies in theater. </li>
   <li> Sep 2026: Completed my 1st year with Apple - a year of horizontal expansion for vertical integration! </li>
   <li> Aug 2026: Extracurricular Achievements: Summited Dzo Jongo East Peak (6,000m+); completed Full Marathon (42.2 km) in 4 hrs 35 sec; Cycled 200+ km in Ladakh, including the Leh to Khardung La uphill climb. </li>
   <li> Jul 2026: Completed a full decade of corporate adventures — building across agile startups, established financial institution, and FAANG! </li>
-  <li> Jun 2026:  Participated in Run for Rocks, 16 km running event organised by Hyderabad Runner's Club and Society to Save Rocks along Narsingi -TSPA Service road, Forestrek Park </li>
+  <li> Jun 2026: Participated in Run for Rocks, 16 km running event organised by Hyderabad Runner's Club and Society to Save Rocks along Narsingi -TSPA Service road, Forestrek Park </li>
   <li> Jun 2026: Volunteered by creating handmade journals at an event organized by Apple  </li>
   <li> May 2026: Visited Mayapur, West Bengal </li>
   <li> May 2026: Visited Odisha State Tribal Museum, Bhubaneswar, Odisha </li>
